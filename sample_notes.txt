@@ -1,0 +1,5 @@
+Rotate API keys every 90 days and immediately after incidents.
+Store keys in a dedicated secret manager rather than source code.
+Audit key access logs weekly and alert on unusual access patterns.
+Use least privilege and separate keys per environment.
+Document rollback steps before any production credential changes.
